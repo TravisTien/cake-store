@@ -1,0 +1,66 @@
+// Flex Mixin
+@mixin flex-row-space-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin flex-row-space-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin flex-row-start-start {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: start;
+}
+
+@mixin flex-row-center-start {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex-col-start-start {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+@mixin flex-col-start-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+@mixin border-test {
+    border: 1px solid $black-color;
+}
+
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// Button Mixin
+@mixin but-outlined-style {
+    padding: 10px 20px;
+    background-color: $white-color;
+    border: 1px solid $black-color;
+    border-radius: 50px;
+}
+
+@mixin but-container-style {
+    padding: 10px 20px;
+    color: $white-color;
+    background-color: $btn-color;
+    border-radius: 50px;
+}
